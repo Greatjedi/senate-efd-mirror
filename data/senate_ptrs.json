@@ -1,5 +1,5 @@
 {
-  "count": 146,
+  "count": 149,
   "filings": [
     {
       "amount": "$1,001 - $15,000",
@@ -1606,9 +1606,42 @@
       "transaction_date": "2026-11-09",
       "type": "P",
       "type_raw": "Purchase"
+    },
+    {
+      "amount": "$100,001 - $250,000",
+      "asset_description": "SiriusXM Holdings Inc. - Common Stock",
+      "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/1d75cb4e-2c07-44bc-b985-ef13e1142388/",
+      "report_date": "2026-11-29",
+      "senator": "John W Hickenlooper",
+      "ticker": "SIRI",
+      "transaction_date": "2026-10-29",
+      "type": "S",
+      "type_raw": "Sale (Full)"
+    },
+    {
+      "amount": "$50,001 - $100,000",
+      "asset_description": "SiriusXM Holdings Inc. - Common Stock",
+      "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/1d75cb4e-2c07-44bc-b985-ef13e1142388/",
+      "report_date": "2026-11-29",
+      "senator": "John W Hickenlooper",
+      "ticker": "SIRI",
+      "transaction_date": "2026-11-04",
+      "type": "S (partial)",
+      "type_raw": "Sale (Partial)"
+    },
+    {
+      "amount": "$100,001 - $250,000",
+      "asset_description": "Liberty Media Corporation - Series C Common Stock",
+      "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/1d75cb4e-2c07-44bc-b985-ef13e1142388/",
+      "report_date": "2026-11-29",
+      "senator": "John W Hickenlooper",
+      "ticker": "FWONK",
+      "transaction_date": "2026-11-09",
+      "type": "S (partial)",
+      "type_raw": "Sale (Partial)"
     }
   ],
-  "generated_utc": "2026-11-29T17:57:43Z",
+  "generated_utc": "2026-11-30T22:42:37Z",
   "lookback_days": 60,
   "skipped_image_only": 0,
   "source": "efdsearch.senate.gov"
