@@ -1,5 +1,5 @@
 {
-  "count": 144,
+  "count": 153,
   "filings": [
     {
       "amount": "$1,001 - $15,000",
@@ -1584,9 +1584,108 @@
       "transaction_date": "2026-11-09",
       "type": "S (partial)",
       "type_raw": "Sale (Partial)"
+    },
+    {
+      "amount": "$500,001 - $1,000,000",
+      "asset_description": "SPRINGFIELD TWP SCH DIST PA GO Rate/Coupon: 5% Matures: 2030-11-15",
+      "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
+      "report_date": "2026-12-02",
+      "senator": "David H McCormick",
+      "ticker": "",
+      "transaction_date": "2026-11-02",
+      "type": "S",
+      "type_raw": "Sale (Full)"
+    },
+    {
+      "amount": "$250,001 - $500,000",
+      "asset_description": "NORTHAMPTON CNTY PA GEN PURP A REV Rate/Coupon: 5% Matures: 2034-11-15",
+      "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
+      "report_date": "2026-12-02",
+      "senator": "David H McCormick",
+      "ticker": "",
+      "transaction_date": "2026-11-02",
+      "type": "S",
+      "type_raw": "Sale (Full)"
+    },
+    {
+      "amount": "$250,001 - $500,000",
+      "asset_description": "CORPUS CHRISTI TEX UTIL SYS REV Rate/Coupon: 5% Matures: 2029-07-15",
+      "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
+      "report_date": "2026-12-02",
+      "senator": "David H McCormick",
+      "ticker": "",
+      "transaction_date": "2026-11-02",
+      "type": "S",
+      "type_raw": "Sale (Full)"
+    },
+    {
+      "amount": "$250,001 - $500,000",
+      "asset_description": "ALVIN TEX INDPT SCH DIST GO Rate/Coupon: 5% Matures: 2035-02-15",
+      "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
+      "report_date": "2026-12-02",
+      "senator": "David H McCormick",
+      "ticker": "",
+      "transaction_date": "2026-11-02",
+      "type": "S",
+      "type_raw": "Sale (Full)"
+    },
+    {
+      "amount": "$250,001 - $500,000",
+      "asset_description": "GS Managed Structured Note Strategy S&P 500 Linked Note",
+      "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
+      "report_date": "2026-12-02",
+      "senator": "David H McCormick",
+      "ticker": "",
+      "transaction_date": "2026-11-04",
+      "type": "P",
+      "type_raw": "Purchase"
+    },
+    {
+      "amount": "$100,001 - $250,000",
+      "asset_description": "GS Managed Structured Note Strategy S&P 500 Linked Note",
+      "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
+      "report_date": "2026-12-02",
+      "senator": "David H McCormick",
+      "ticker": "",
+      "transaction_date": "2026-11-05",
+      "type": "P",
+      "type_raw": "Purchase"
+    },
+    {
+      "amount": "$100,001 - $250,000",
+      "asset_description": "GS Managed Structured Note Strategy S&P 500 Linked Note",
+      "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
+      "report_date": "2026-12-02",
+      "senator": "David H McCormick",
+      "ticker": "",
+      "transaction_date": "2026-11-09",
+      "type": "P",
+      "type_raw": "Purchase"
+    },
+    {
+      "amount": "$250,001 - $500,000",
+      "asset_description": "GS Managed Structured Note Strategy S&P 500 Linked Note",
+      "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
+      "report_date": "2026-12-02",
+      "senator": "David H McCormick",
+      "ticker": "",
+      "transaction_date": "2026-11-10",
+      "type": "P",
+      "type_raw": "Purchase"
+    },
+    {
+      "amount": "$100,001 - $250,000",
+      "asset_description": "PENNSYLVANIA ST GO Rate/Coupon: 5% Matures: 2031-09-01",
+      "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
+      "report_date": "2026-12-02",
+      "senator": "David H McCormick",
+      "ticker": "",
+      "transaction_date": "2026-11-16",
+      "type": "P",
+      "type_raw": "Purchase"
     }
   ],
-  "generated_utc": "2026-12-02T07:01:53Z",
+  "generated_utc": "2026-12-03T11:43:20Z",
   "lookback_days": 60,
   "skipped_image_only": 0,
   "source": "efdsearch.senate.gov"
