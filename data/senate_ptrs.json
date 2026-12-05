@@ -1,5 +1,5 @@
 {
-  "count": 153,
+  "count": 155,
   "filings": [
     {
       "amount": "$1,001 - $15,000",
@@ -1683,9 +1683,31 @@
       "transaction_date": "2026-11-16",
       "type": "P",
       "type_raw": "Purchase"
+    },
+    {
+      "amount": "$1,001 - $15,000",
+      "asset_description": "ElementCompany LLC \u2013 WCAS XIV Co-Investors LLC \u2013 Select Medical Company: Select Medical (Mechanicsburg, PA) Description: Healthcare Facilities",
+      "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/79f071aa-f042-4d52-b525-8ebc5808d09c/",
+      "report_date": "2026-12-04",
+      "senator": "Timothy P Sheehy",
+      "ticker": "",
+      "transaction_date": "2026-06-30",
+      "type": "P",
+      "type_raw": "Purchase"
+    },
+    {
+      "amount": "$1,001 - $15,000",
+      "asset_description": "ElementCompany LLC \u2013 WCAS XIV Co-Investors LLC \u2013 Primary Care Parent II, LLC Company: Primary Care Parent II, LLC (Louisville, KY) Description: Joint Venture Healthcare Provider",
+      "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/79f071aa-f042-4d52-b525-8ebc5808d09c/",
+      "report_date": "2026-12-04",
+      "senator": "Timothy P Sheehy",
+      "ticker": "",
+      "transaction_date": "2026-10-20",
+      "type": "S",
+      "type_raw": "Sale (Full)"
     }
   ],
-  "generated_utc": "2026-12-04T18:07:28Z",
+  "generated_utc": "2026-12-05T18:09:11Z",
   "lookback_days": 60,
   "skipped_image_only": 0,
   "source": "efdsearch.senate.gov"
