@@ -1,5 +1,5 @@
 {
-  "count": 156,
+  "count": 163,
   "filings": [
     {
       "amount": "$1,001 - $15,000",
@@ -1716,9 +1716,86 @@
       "transaction_date": "2026-11-30",
       "type": "S (partial)",
       "type_raw": "Sale (Partial)"
+    },
+    {
+      "amount": "$100,001 - $250,000",
+      "asset_description": "Texas Water Dev Brd Revenue Bond Rate/Coupon: 5.0% Matures: 2031-10-15",
+      "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+      "report_date": "2026-12-09",
+      "senator": "Rick Scott",
+      "ticker": "",
+      "transaction_date": "2026-11-10",
+      "type": "S",
+      "type_raw": "Sale (Full)"
+    },
+    {
+      "amount": "$100,001 - $250,000",
+      "asset_description": "Charleston SC Waterworks & Sewer Revenue Bond Rate/Coupon: 5.0% Matures: 2049-01-01",
+      "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+      "report_date": "2026-12-09",
+      "senator": "Rick Scott",
+      "ticker": "",
+      "transaction_date": "2026-11-10",
+      "type": "P",
+      "type_raw": "Purchase"
+    },
+    {
+      "amount": "$100,001 - $250,000",
+      "asset_description": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond Rate/Coupon: 5.25% Matures: 2051-07-01",
+      "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+      "report_date": "2026-12-09",
+      "senator": "Rick Scott",
+      "ticker": "",
+      "transaction_date": "2026-11-12",
+      "type": "P",
+      "type_raw": "Purchase"
+    },
+    {
+      "amount": "$100,001 - $250,000",
+      "asset_description": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond Rate/Coupon: 5.25% Matures: 2051-07-01",
+      "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+      "report_date": "2026-12-09",
+      "senator": "Rick Scott",
+      "ticker": "",
+      "transaction_date": "2026-11-12",
+      "type": "P",
+      "type_raw": "Purchase"
+    },
+    {
+      "amount": "$500,001 - $1,000,000",
+      "asset_description": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond Rate/Coupon: 5.25% Matures: 2051-07-01",
+      "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+      "report_date": "2026-12-09",
+      "senator": "Rick Scott",
+      "ticker": "",
+      "transaction_date": "2026-11-12",
+      "type": "P",
+      "type_raw": "Purchase"
+    },
+    {
+      "amount": "$250,001 - $500,000",
+      "asset_description": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond Rate/Coupon: 5.25% Matures: 2051-07-01",
+      "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+      "report_date": "2026-12-09",
+      "senator": "Rick Scott",
+      "ticker": "",
+      "transaction_date": "2026-11-12",
+      "type": "P",
+      "type_raw": "Purchase"
+    },
+    {
+      "amount": "$250,001 - $500,000",
+      "asset_description": "King County Washington Sewer Revenue Bond Rate/Coupon: 5.0% Matures: 2043-01-01",
+      "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+      "report_date": "2026-12-09",
+      "senator": "Rick Scott",
+      "ticker": "",
+      "transaction_date": "2026-11-13",
+      "type": "S",
+      "type_raw": "Sale (Full)"
     }
   ],
-  "generated_utc": "2026-12-08T21:27:21Z",
+  "generated_utc": "2026-12-10T00:11:58Z",
   "lookback_days": 60,
   "skipped_image_only": 0,
   "source": "efdsearch.senate.gov"
