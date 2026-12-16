@@ -1,5 +1,5 @@
 {
-  "count": 163,
+  "count": 165,
   "filings": [
     {
       "amount": "$1,001 - $15,000",
@@ -1793,9 +1793,31 @@
       "transaction_date": "2026-11-13",
       "type": "S",
       "type_raw": "Sale (Full)"
+    },
+    {
+      "amount": "$15,001 - $50,000",
+      "asset_description": "Wells Fargo & Company Common Stock",
+      "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/8025fb1f-7af2-4781-8bfc-4e6baa319996/",
+      "report_date": "2026-12-15",
+      "senator": "A. Mitchell McConnell, Jr.",
+      "ticker": "WFC",
+      "transaction_date": "2026-12-01",
+      "type": "P",
+      "type_raw": "Purchase"
+    },
+    {
+      "amount": "$15,001 - $50,000",
+      "asset_description": "Florida State Transportation Revenue Bond Rate/Coupon: 5.0% Matures: 2035-07-01",
+      "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/2dd4668b-3e6c-4dd1-b6bf-0e75e89cfe4b/",
+      "report_date": "2026-12-15",
+      "senator": "Alan Armstrong",
+      "ticker": "",
+      "transaction_date": "2026-11-25",
+      "type": "P",
+      "type_raw": "Purchase"
     }
   ],
-  "generated_utc": "2026-12-15T06:48:28Z",
+  "generated_utc": "2026-12-16T04:24:19Z",
   "lookback_days": 60,
   "skipped_image_only": 0,
   "source": "efdsearch.senate.gov"
