@@ -1,17 +1,6 @@
 {
-  "count": 142,
+  "count": 147,
   "filings": [
-    {
-      "amount": "$250,001 - $500,000",
-      "asset_description": "Williams Companies, Inc. (The) Common Stock Option Type: Call Strike price: $80.00 Expires: 2026-12-18",
-      "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/6aa5ccb2-ff27-491a-9314-778b9ab37964/",
-      "report_date": "2026-10-22",
-      "senator": "Alan Armstrong",
-      "ticker": "WMB",
-      "transaction_date": "2026-09-08",
-      "type": "S",
-      "type_raw": "Sale (Full)"
-    },
     {
       "amount": "$50,001 - $100,000",
       "asset_description": "A-IC, a series of A-ST Opportunity Funds LLC Company: Intercom, Inc (New York, NY) Description: Messaging Software",
@@ -572,6 +561,72 @@
       "transaction_date": "2026-10-20",
       "type": "P",
       "type_raw": "Purchase"
+    },
+    {
+      "amount": "$15,001 - $50,000",
+      "asset_description": "Amgen Inc. - Common Stock",
+      "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/02b5fe88-e8e1-4ef3-b6b5-6a46b420fb3c/",
+      "report_date": "2026-11-02",
+      "senator": "Sheldon Whitehouse",
+      "ticker": "AMGN",
+      "transaction_date": "2026-10-15",
+      "type": "S",
+      "type_raw": "Sale (Full)"
+    },
+    {
+      "amount": "$1,001 - $15,000",
+      "asset_description": "Microsoft Corporation - Common Stock",
+      "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/02b5fe88-e8e1-4ef3-b6b5-6a46b420fb3c/",
+      "report_date": "2026-11-02",
+      "senator": "Sheldon Whitehouse",
+      "ticker": "MSFT",
+      "transaction_date": "2026-10-15",
+      "type": "S (partial)",
+      "type_raw": "Sale (Partial)"
+    },
+    {
+      "amount": "$1,001 - $15,000",
+      "asset_description": "Apple Inc. - Common Stock",
+      "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/a89c0c6b-4c12-4955-98f9-3a54ca52d8a3/",
+      "report_date": "2026-11-04",
+      "senator": "Shelley M Capito",
+      "ticker": "AAPL",
+      "transaction_date": "2026-10-21",
+      "type": "S (partial)",
+      "type_raw": "Sale (Partial)"
+    },
+    {
+      "amount": "$1,001 - $15,000",
+      "asset_description": "Meta Platforms, Inc. - Class A Common Stock",
+      "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/a89c0c6b-4c12-4955-98f9-3a54ca52d8a3/",
+      "report_date": "2026-11-04",
+      "senator": "Shelley M Capito",
+      "ticker": "META",
+      "transaction_date": "2026-10-21",
+      "type": "S (partial)",
+      "type_raw": "Sale (Partial)"
+    },
+    {
+      "amount": "$1,001 - $15,000",
+      "asset_description": "Microsoft Corporation - Common Stock",
+      "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/a89c0c6b-4c12-4955-98f9-3a54ca52d8a3/",
+      "report_date": "2026-11-04",
+      "senator": "Shelley M Capito",
+      "ticker": "MSFT",
+      "transaction_date": "2026-10-21",
+      "type": "S (partial)",
+      "type_raw": "Sale (Partial)"
+    },
+    {
+      "amount": "$1,001 - $15,000",
+      "asset_description": "Zoetis Inc. Class A Common Stock",
+      "ptr_link": "https://efdsearch.senate.gov/search/view/ptr/a89c0c6b-4c12-4955-98f9-3a54ca52d8a3/",
+      "report_date": "2026-11-04",
+      "senator": "Shelley M Capito",
+      "ticker": "ZTS",
+      "transaction_date": "2026-10-21",
+      "type": "S",
+      "type_raw": "Sale (Full)"
     },
     {
       "amount": "$1,001 - $15,000",
@@ -1564,7 +1619,7 @@
       "type_raw": "Purchase"
     }
   ],
-  "generated_utc": "2026-12-21T19:10:59Z",
+  "generated_utc": "2026-12-22T16:56:40Z",
   "lookback_days": 60,
   "skipped_image_only": 0,
   "source": "efdsearch.senate.gov"
